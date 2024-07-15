@@ -1,4 +1,7 @@
 # SceneChange
+![SceneProcessor](https://github.com/user-attachments/assets/c5fa7bba-c461-4a1a-89b1-f748ad596dfa)
+
+
 1. 배경)
     1. 씬 전환 시 게임이 정지하는 현상을 최소화 하기 위해 구현
 
