@@ -1,4 +1,4 @@
-# Overview_InitCampScene
+# Overview_SceneProcessor_Camp
 
 1. 구현 목표
 * CampScene 시작 시 Inventory Data 동기화 및 Inventory GUI 구현을 수행한다. 
