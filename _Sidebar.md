@@ -3,8 +3,8 @@
 * [SceneProcessor](https://github.com/ln32/Project_RoglikeGame/wiki/SceneProcessor)
     * [MyInputManager]  <!-- input react display 분리 -->
     * [SceneToSceneFuncSGT]
-      * [SceneToSceneFuncSGT : SceneChangingShader] <!-- custom으로 바로 가기 -->
-      * [SceneToSceneFuncSGT : AsyncLoadScene] <!-- input react display 분리 -->
+      * [STS : SceneChangingShader] <!-- custom으로 바로 가기 -->
+      * [STS : AsyncLoadScene] <!-- input react display 분리 -->
 > ***
 * [Scene_Map](https://github.com/ln32/Project_RoglikeGame/wiki/SceneProcessor_Map)<!-- btn bind / light Shading / custom Shaders / reduce batch / Data Ctrl -->
   * [CreateStageScenario](https://github.com/ln32/Project_RoglikeGame/wiki/MapCreate)<!-- EventNodeDataToPlace -->
