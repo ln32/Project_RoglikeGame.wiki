@@ -1,3 +1,5 @@
+***
+
 Overall
 * [ MyInputManager ]()
 * [ SceneProcessor ]()
@@ -66,7 +68,8 @@ Overall
       > > [ CreateFloatingNode : place bgobj ] 
   </details>
 
-***
+> ***
+
 * [ Scene_Camp ]()
   >
   > <details> <summary> [ CampScenario: MainAction ] </summary> 
@@ -78,26 +81,15 @@ Overall
 
 * [ Camp : Ingredient Poker ]()
 
-***
+> ***
 
 * [ Scene_Camp ]()
 
   > <details> <summary> [ CampScenario: MainAction ] </summary> 
-  > 
+
   > > [ CampScenario : SceneProcessor_Shop ]     
   > > [ CampScenario : 전용 gui 구현 ]  
   > > [ CampScenario : 구입 및 판매 동전 이펙트 관리(외부링크) ]()  
   </details>
 
-MapScenario [ - ]
-* [ MapScenario details ]    
-        extra details > [ SceneProcessor_Map / - ]
-* [ CreateStageScenario ]
-    * [ CS : CreateFloatingNode ]		
-        extra details > [ 정해진 노드 셋 / 단계적 데이터 구체화 / combine child 할당 / event Table / set total data + get next layer data / set event ]
-    * [ CS : CreateMap_asVisual ]
-        extra details > [ SetEventPos / NodeScriptPerLevel / connect road / set siluet, detail / get database / place bgobj ]
 ***
-* [A]() <details> <summary> A </summary> 
-  * [B]()
-</details>
