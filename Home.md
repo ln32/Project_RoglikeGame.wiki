@@ -29,15 +29,14 @@ Overall
   > > [ MapScenario :  -- ]  
   </details>
    
-    * [CreateStageScenario]() 
+  * [CreateStageScenario]() 
+    
+    > <details> <summary> [ CreateStageScenario: MainAction ] </summary> 
+    > 
+    > > [ CreateStageScenario :  - ]  
+    > > [ CreateStageScenario :  -- ]   </details>
 
-      > <details> <summary> [ CreateStageScenario: MainAction ] </summary> 
-      > 
-      > > [ CreateStageScenario :  - ]  
-      > > [ CreateStageScenario :  -- ]  
-  </details>
-
-    * [CreateFloatingNode]() 
+    * [ CreateStageScenario : CreateFloatingNode ]() 
 
       > <details> <summary> [ CreateFloatingNode : MainAction ] </summary> 
       > 
@@ -46,9 +45,9 @@ Overall
       > > [ CreateFloatingNode : combine child 할당 ]     
       > > [ CreateFloatingNode : set total data + get next layer data ]   
       > > [ CreateFloatingNode : set event ]     
-  </details>
+    </details>
 
-    * [CreateMapVisual]() 
+    * [ CreateStageScenario : CreateMapVisual ]() 
 
       > <details> <summary> [ CreateMapVisual : MainAction ] </summary> 
       > 
@@ -58,7 +57,7 @@ Overall
       > > [ CreateFloatingNode : set siluet, detail ]   
       > > [ CreateFloatingNode : get database ]     
       > > [ CreateFloatingNode : place bgobj ] 
-  </details>
+    </details>
 
 > ***
 
