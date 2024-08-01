@@ -1,25 +1,103 @@
 Overall
-* [ MyInputManager ]
-* [ SceneProcessor ]
-  * [ SceneToSceneFuncSGT ]
-    * [ SceneToSceneFuncSGT details ] 		[ just flow text ]
-    * [ STS : SceneChangingShader ] 		[ custom ve로 바로 가기 ]
-    * [ STS : AsyncLoadScene ] 		 	[ input react display 분리 ]
+* [ MyInputManager ]()
+* [ SceneProcessor ]()
+  > <details> <summary> [ SceneProcessor : MainAction ] </summary> 
+  > 
+  > > [ details 1 ]   
+  > > [ details 2 ] 
+  </details>
 
-[ Inventory ] 					[ 진입 및 빠져나갈때 데이터겟셋 구현, blur 구현, input -> react -> display ]
+  * [ SceneToSceneFuncSGT ]()
+    > <details> <summary> [ SceneProcessor : MainAction ] </summary> 
+    > 
+    > > [ details 1 ]   
+    > > [ details 2 ] 
+    </details>
+
+    * [ STS : SceneChangingShader ]() <!--custom ve로 바로 가기-->
+    * [ STS : AsyncLoadScene ]() <!--input react display 분리 개요 설명-->
+
+> ***
+
+* [ Inventory ] <details> <summary> details </summary> 
+  * [ Inventory : 진입 및 빠져나갈때 데이터겟셋 구현 ]  
+  * [ Inventory : blur 구현 ]  
+  * [ Inventory : input -> react -> display ]  
+</details>
+
+> ***
+
+* [ MapScenario ]()
+  > <details> <summary> [ MapScenario: MainAction ] </summary> 
+  > 
+  > > [ MapScenario : SceneProcessor_Map ]     
+  > > [ MapScenario : [ btn bind / light Shading / custom Shaders / reduce batch / Data Ctrl / SceneProcessor_Map ] ]  
+  > > [ MapScenario :  -- ]  
+  </details>
+   
+    * [CreateStageScenario]() 
+
+      > <details> <summary> [ CreateStageScenario: MainAction ] </summary> 
+      > 
+      > > [ CreateStageScenario :  - ]  
+      > > [ CreateStageScenario :  -- ]  
+  </details>
+
+    * [CreateFloatingNode]() 
+
+      > <details> <summary> [ CreateFloatingNode : MainAction ] </summary> 
+      > 
+      > > [ CreateFloatingNode : 정해진 노드 셋 ]
+      > > [ CreateFloatingNode : 단계적 데이터 구체화 ]     
+      > > [ CreateFloatingNode : combine child 할당 ]     
+      > > [ CreateFloatingNode : set total data + get next layer data ]   
+      > > [ CreateFloatingNode : set event ]     
+  </details>
+
+    * [CreateMapVisual]() 
+
+      > <details> <summary> [ CreateMapVisual : MainAction ] </summary> 
+      > 
+      > > [ CreateFloatingNode : SetEventPos  ]
+      > > [ CreateFloatingNode : NodeScriptPerLevel  ]     
+      > > [ CreateFloatingNode : connect road ]     
+      > > [ CreateFloatingNode : set siluet, detail ]   
+      > > [ CreateFloatingNode : get database ]     
+      > > [ CreateFloatingNode : place bgobj ] 
+  </details>
+
+***
+* [ Scene_Camp ]()
+  >
+  > <details> <summary> [ CampScenario: MainAction ] </summary> 
+  > 
+  > > [ CampScenario : SceneProcessor_Camp ]     
+  > > [ CampScenario : Cook Sysytem ]  
+  > > [ CampScenario : 전용 gui 구현 ]
+  </details>
+
+* [ Camp : Ingredient Poker ]()
+
+***
+
+* [ Scene_Camp ]()
+
+  > <details> <summary> [ CampScenario: MainAction ] </summary> 
+  > 
+  > > [ CampScenario : SceneProcessor_Shop ]     
+  > > [ CampScenario : 전용 gui 구현 ]  
+  > > [ CampScenario : 구입 및 판매 동전 이펙트 관리(외부링크) ]()  
+  </details>
 
 MapScenario [ - ]
-* [ MapScenario details ]    extra details > [ SceneProcessor_Map / - ]
+* [ MapScenario details ]    
+        extra details > [ SceneProcessor_Map / - ]
 * [ CreateStageScenario ]
-    * [ CS : CreateFloatingNode ]		[ 뻔한 초식의 시작과 끝 구현 / 단계적 데이터 구체 / combine으로 child 결정 및 할당 / event Table / set total data + get next layer data / set event ]
-    * [ CS : CreateMap_asVisual ]		[ SetEventPos / NodeScriptPerLevel / connect road / set siluet, detail / get database / place bgobj ]
-
-
-Scene_Camp [ - ]
-   details > [ btn bind / light Shading / custom Shaders / reduce batch / Data Ctrl ]
-* [ SceneProcessor_Map ]			[ - ]
-* [ 포커시스템 ]
-
-Scene_Shop [ 전용 guis들, 버튼들,  ]
-
-[Link Text](StartPage)
+    * [ CS : CreateFloatingNode ]		
+        extra details > [ 정해진 노드 셋 / 단계적 데이터 구체화 / combine child 할당 / event Table / set total data + get next layer data / set event ]
+    * [ CS : CreateMap_asVisual ]
+        extra details > [ SetEventPos / NodeScriptPerLevel / connect road / set siluet, detail / get database / place bgobj ]
+***
+* [A]() <details> <summary> A </summary> 
+  * [B]()
+</details>
