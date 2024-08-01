@@ -21,14 +21,6 @@ Overall
 
 > ***
 
-* [ Inventory ] <details> <summary> details </summary> 
-  * [ Inventory : 진입 및 빠져나갈때 데이터겟셋 구현 ]  
-  * [ Inventory : blur 구현 ]  
-  * [ Inventory : input -> react -> display ]  
-</details>
-
-> ***
-
 * [ MapScenario ]()
   > <details> <summary> [ MapScenario: MainAction ] </summary> 
   > 
@@ -67,6 +59,14 @@ Overall
       > > [ CreateFloatingNode : get database ]     
       > > [ CreateFloatingNode : place bgobj ] 
   </details>
+
+> ***
+
+* [ Inventory ] <details> <summary> details </summary> 
+  * [ Inventory : 진입 및 빠져나갈때 데이터겟셋 구현 ]  
+  * [ Inventory : blur 구현 ]  
+  * [ Inventory : input -> react -> display ]  
+</details>
 
 > ***
 
