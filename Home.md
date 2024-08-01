@@ -62,34 +62,37 @@ Overall
 
 > ***
 
-* [ Inventory ] <details> <summary> details </summary> 
-  * [ Inventory : 진입 및 빠져나갈때 데이터겟셋 구현 ]  
-  * [ Inventory : blur 구현 ]  
-  * [ Inventory : input -> react -> display ]  
-</details>
+* [ Inventory ]()
+
+  > <details> <summary> [ SceneProcessor : MainAction ] </summary> 
+  > 
+  > > [ Inventory : 진입 및 빠져나갈때 데이터겟셋 구현 ]  
+  > > [ Inventory : input -> react -> display ]  
+  > > [ Inventory : blur 구현 ] 
+  </details>
 
 > ***
 
 * [ Scene_Camp ]()
   >
-  > <details> <summary> [ CampScenario: MainAction ] </summary> 
+  > <details> <summary> [ CampScenario : MainAction ] </summary> 
   > 
   > > [ CampScenario : SceneProcessor_Camp ]     
   > > [ CampScenario : Cook Sysytem ]  
   > > [ CampScenario : 전용 gui 구현 ]
   </details>
 
-* [ Camp : Ingredient Poker ]()
+  * [ Camp : Ingredient Poker ]()
 
 > ***
 
-* [ Scene_Camp ]()
+* [ Scene_Shop ]()
 
-  > <details> <summary> [ CampScenario: MainAction ] </summary> 
+  > <details> <summary> [ ShopScenario : MainAction ] </summary> 
   > 
-  > > [ CampScenario : SceneProcessor_Shop ]     
-  > > [ CampScenario : 전용 gui 구현 ]  
-  > > [ CampScenario : 구입 및 판매 동전 이펙트 관리(외부링크) ]()  
+  > > [ ShopScenario : SceneProcessor_Shop ]     
+  > > [ ShopScenario : 전용 gui 구현 ]  
+  > > [ ShopScenario : 구입 및 판매 동전 이펙트 관리(외부링크) ]()  
   </details>
 
 ***
