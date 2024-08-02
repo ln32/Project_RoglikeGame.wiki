@@ -1,31 +1,109 @@
-
 ***
-* [SceneProcessor](https://github.com/ln32/Project_RoglikeGame/wiki/SceneProcessor)
-    * [MyInputManager]  <!-- input react display 분리 -->
-    * [SceneToSceneFuncSGT]
-      * [STS : SceneChangingShader] <!-- custom으로 바로 가기 -->
-      * [STS : AsyncLoadScene] <!-- input react display 분리 -->
+
+* Overall
+  
+  > * [ MyInputManager ]()
+  >
+  > * [ SceneProcessor ]()
+  >   
+  >   >   > <details> <summary> [ SceneProcessor : MainAction ] </summary> 
+  >   >   > 
+  >   >   > * [ details 1 ]   
+  >   >   > * [ details 2 ] 
+  >   >   </details>
+  >   > 
+  >   > * [ SceneToSceneFuncSGT ]()
+  >   >   
+  >   >   >   > <details> <summary> [ SceneToSceneFuncSGT : MainAction ] </summary> 
+  >   >   >   > 
+  >   >   >   > * [ details 1 ]   
+  >   >   >   > * [ details 2 ] 
+  >   >   >   </details>
+  >   >   > 
+  >   >   >   * [ STS : SceneChangingShader ]() <!--custom ve로 바로 가기-->
+  >   >   >   * [ STS : AsyncLoadScene ]() <!--input react display 분리 개요 설명-->
+
 > ***
-* [Scene_Map](https://github.com/ln32/Project_RoglikeGame/wiki/SceneProcessor_Map)<!-- btn bind / light Shading / custom Shaders / reduce batch / Data Ctrl -->
-  * [CreateStageScenario](https://github.com/ln32/Project_RoglikeGame/wiki/MapCreate)<!-- EventNodeDataToPlace -->
-    * [CreateFloatingNode](https://github.com/ln32/Project_RoglikeGame/wiki/MapDataCreate)<!-- 뻔한 초식의 시작과 끝 구현 / 단계적 데이터 구체 / combine으로 child 결정 및 할당 / event Table / set total data + get next layer data / set event -->
-    * [CreateMapVisual]<!-- SetEventPos / NodeScriptPerLevel / connect road / set siluet, detail / get database / place bgobj -->
 
+* [ MapScenario ]()
+
+  >   > <details> <summary> [ MapScenario : MainAction ] </summary> 
+  >   >  
+  >   > * [ SceneProcessor_Map ]   
+  >   > * [ btn bind ]   
+  >   > * [ light Shading ] 
+  >   > * [ Data Ctrl ] 
+  >   > * [ reduce batch ] 
+  >   > * [ custom Shaders ] 
+  >   </details>
+  >  
+  > 
+  > * [ CreateStageScenario ]()
+  > 
+  >   >   > <details> <summary> [ CreateStageScenario : MainAction ] </summary> 
+  >   >   > 
+  >   >   > * [ CreateStageScenario details 1 ]   
+  >   >   > * [ CreateStageScenario details 2 ] 
+  >   >   </details>
+  >   > 
+  >   > * [ CreateStageScenario : CreateFloatingNode ]() <!--custom ve로 바로 가기-->
+  >   >   
+  >   >   >   <details> <summary> [ CreateFloatingNode : MainAction ] </summary> 
+  >   >   >   
+  >   >   >   * [ CreateFloatingNode : SetEventPos ]   
+  >   >   >   * [ CreateFloatingNode : NodeScriptPerLevel ]   
+  >   >   >   * [ CreateFloatingNode : connect road ]   
+  >   >   >   * [ CreateFloatingNode : set siluet, detail ]   
+  >   >   >   * [ CreateFloatingNode : get database ]   
+  >   >     </details>
+  >   >   
+  >   > * [ CreateStageScenario : CreateMapVisual ]() <!--custom ve로 바로 가기-->
+  >   >   
+  >   >   >   <details> <summary> [ CreateMapVisual : MainAction ] </summary> 
+  >   >   >   
+  >   >   >   * [ CreateMapVisual : 정해진 노드 셋 ]
+  >   >   >   * [ CreateMapVisual : 단계적 데이터 구체화 ]     
+  >   >   >   * [ CreateMapVisual : combine child 할당 ]     
+  >   >   >   * [ CreateMapVisual : set total data + get next layer data ]   
+  >   >   >   * [ CreateMapVisual : set event ]    
+  >   >     </details>
+  >   >   
 
 > ***
 
-* [Scene_Camp](https://github.com/ln32/Project_RoglikeGame/wiki/SceneProcessor_Camp)
-  * [Func]<!-- 포커시스템, 각 상황 별 상호작용 시나리오 , camp 전용 GUI들 구현 -->
+* [ Inventory ]()
 
+  >   > <details> <summary> [ MapScenario : MainAction ] </summary> 
+  >   >  
+  >   > * [ Inventory : 진입 및 빠져나갈때 데이터겟셋 구현 ]  
+  >   > * [ Inventory : input -> react -> display ] 
+  >   > * [ Inventory : blur 구현 ] 
+  >   </details>
+  >  
 
 > ***
 
-* [Scene_Shop](https://github.com/ln32/Project_RoglikeGame/wiki/SceneProcessor_Shop)
-  * [Func]<!-- 구입 쉐이더, shop 전용 GUI들 구현 -->
+* [ CampScenario ]()
 
+  >    
+  >    > <details> <summary> [ CampScenario : MainAction ] </summary> 
+  >    > 
+  >    > * [ SceneProcessor_Camp ]   
+  >    > * [ Cook Sysyte ] 
+  >    > * [ 전용 gui 구현 ] 
+  >    </details>
+  >  
+  >  * [ Camp : Ingredient Poker ]()
 
 > ***
 
-* [Inventory]
-  * [Inventory : DragDropSystem]<!-- 진입 및 빠져나갈때 데이터셋 구현, blur 구현, input -> react -> display  -->
+* [ Scene_Shop ]()
+
+  > <details> <summary> [ ShopScenario : MainAction ] </summary> 
+  > 
+  > > [ ShopScenario : SceneProcessor_Shop ]     
+  > > [ ShopScenario : 전용 gui 구현 ]  
+  > > [ ShopScenario : 구입 및 판매 동전 이펙트 관리(외부링크) ]()  
+  </details>
+
 ***
