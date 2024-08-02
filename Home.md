@@ -3,7 +3,7 @@
 * Overall
   
   > * [ MyInputManager ]()
-
+  >
   > * [ SceneProcessor ]()
   >   
   >   >   > <details> <summary> [ SceneProcessor : MainAction ] </summary> 
@@ -23,70 +23,77 @@
   >   >   >   * [ STS : SceneChangingShader ]() <!--custom ve로 바로 가기-->
   >   >   >   * [ STS : AsyncLoadScene ]() <!--input react display 분리 개요 설명-->
 
-
 > ***
 
 * [ MapScenario ]()
-  > <details> <summary> [ MapScenario: MainAction ] </summary> 
+
+  >   > <details> <summary> [ MapScenario : MainAction ] </summary> 
+  >   >  
+  >   > * [ SceneProcessor_Map ]   
+  >   > * [ btn bind ]   
+  >   > * [ light Shading ] 
+  >   > * [ Data Ctrl ] 
+  >   > * [ reduce batch ] 
+  >   > * [ custom Shaders ] 
+  >   </details>
+  >  
   > 
-  > > [ MapScenario : SceneProcessor_Map ]     
-  > > [ MapScenario : [ btn bind / light Shading / custom Shaders / reduce batch / Data Ctrl / SceneProcessor_Map ] ]  
-  > > [ MapScenario :  -- ]  
-  </details>
-   
-  * [CreateStageScenario]() 
-    
-    > <details> <summary> [ CreateStageScenario: MainAction ] </summary> 
-    > 
-    > > [ CreateStageScenario :  - ]  
-    > > [ CreateStageScenario :  -- ]   </details>
-
-    * [ CreateStageScenario : CreateFloatingNode ]() 
-
-      > <details> <summary> [ CreateFloatingNode : MainAction ] </summary> 
-      > 
-      > > [ CreateFloatingNode : 정해진 노드 셋 ]
-      > > [ CreateFloatingNode : 단계적 데이터 구체화 ]     
-      > > [ CreateFloatingNode : combine child 할당 ]     
-      > > [ CreateFloatingNode : set total data + get next layer data ]   
-      > > [ CreateFloatingNode : set event ]     
-    </details>
-
-    * [ CreateStageScenario : CreateMapVisual ]() 
-
-      > <details> <summary> [ CreateMapVisual : MainAction ] </summary> 
-      > 
-      > > [ CreateFloatingNode : SetEventPos  ]
-      > > [ CreateFloatingNode : NodeScriptPerLevel  ]     
-      > > [ CreateFloatingNode : connect road ]     
-      > > [ CreateFloatingNode : set siluet, detail ]   
-      > > [ CreateFloatingNode : get database ]     
-      > > [ CreateFloatingNode : place bgobj ] 
-    </details>
+  > * [ CreateStageScenario ]()
+  > 
+  >   >   > <details> <summary> [ CreateStageScenario : MainAction ] </summary> 
+  >   >   > 
+  >   >   > * [ CreateStageScenario details 1 ]   
+  >   >   > * [ CreateStageScenario details 2 ] 
+  >   >   </details>
+  >   > 
+  >   > * [ CreateStageScenario : CreateFloatingNode ]() <!--custom ve로 바로 가기-->
+  >   >   
+  >   >   >   <details> <summary> [ CreateFloatingNode : MainAction ] </summary> 
+  >   >   >   
+  >   >   >   * [ CreateFloatingNode : SetEventPos ]   
+  >   >   >   * [ CreateFloatingNode : NodeScriptPerLevel ]   
+  >   >   >   * [ CreateFloatingNode : connect road ]   
+  >   >   >   * [ CreateFloatingNode : set siluet, detail ]   
+  >   >   >   * [ CreateFloatingNode : get database ]   
+  >   >     </details>
+  >   >   
+  >   > * [ CreateStageScenario : CreateMapVisual ]() <!--custom ve로 바로 가기-->
+  >   >   
+  >   >   >   <details> <summary> [ CreateMapVisual : MainAction ] </summary> 
+  >   >   >   
+  >   >   >   * [ CreateMapVisual : 정해진 노드 셋 ]
+  >   >   >   * [ CreateMapVisual : 단계적 데이터 구체화 ]     
+  >   >   >   * [ CreateMapVisual : combine child 할당 ]     
+  >   >   >   * [ CreateMapVisual : set total data + get next layer data ]   
+  >   >   >   * [ CreateMapVisual : set event ]    
+  >   >     </details>
+  >   >   
 
 > ***
 
 * [ Inventory ]()
 
-  > <details> <summary> [ SceneProcessor : MainAction ] </summary> 
-  > 
-  > > [ Inventory : 진입 및 빠져나갈때 데이터겟셋 구현 ]  
-  > > [ Inventory : input -> react -> display ]  
-  > > [ Inventory : blur 구현 ] 
-  </details>
+  >   > <details> <summary> [ MapScenario : MainAction ] </summary> 
+  >   >  
+  >   > * [ Inventory : 진입 및 빠져나갈때 데이터겟셋 구현 ]  
+  >   > * [ Inventory : input -> react -> display ] 
+  >   > * [ Inventory : blur 구현 ] 
+  >   </details>
+  >  
 
 > ***
 
-* [ Scene_Camp ]()
-  >
-  > <details> <summary> [ CampScenario : MainAction ] </summary> 
-  > 
-  > > [ CampScenario : SceneProcessor_Camp ]     
-  > > [ CampScenario : Cook Sysytem ]  
-  > > [ CampScenario : 전용 gui 구현 ]
-  </details>
+* [ CampScenario ]()
 
-  * [ Camp : Ingredient Poker ]()
+  >    
+  >    > <details> <summary> [ CampScenario : MainAction ] </summary> 
+  >    > 
+  >    > * [ SceneProcessor_Camp ]   
+  >    > * [ Cook Sysyte ] 
+  >    > * [ 전용 gui 구현 ] 
+  >    </details>
+  >  
+  >  * [ Camp : Ingredient Poker ]()
 
 > ***
 
