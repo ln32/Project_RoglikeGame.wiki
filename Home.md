@@ -1,49 +1,28 @@
 ***
 
-Overall
+* Overall
+  
+  > * [ MyInputManager ]()
 
-* [ MyInputManager ]()
-> > * [ SceneProcessor ]()
-> > > >   > <details> <summary> [ SceneProcessor : MainAction ] </summary> 
-> > > >   > 
-> > > >   > > [ details 1 ]   
-> > > >   > > [ details 2 ] 
-> > > >   </details>
-> > > > 
-> > > >   * [ SceneToSceneFuncSGT ]()
-> > > > > >   > <details> <summary> [ SceneProcessor : MainAction ] </summary> 
-> > > > > >   > 
-> > > > > >   > > [ details 1 ]   
-> > > > > >   > > [ details 2 ] 
-> > > > > >     </details>
-> > > > > >
-> > > > > >   * [ STS : SceneChangingShader ]() <!--custom ve로 바로 가기-->
-> > > > > >   * [ STS : AsyncLoadScene ]() <!--input react display 분리 개요 설명-->
+  > * [ SceneProcessor ]()
+  >   
+  >   >   > <details> <summary> [ SceneProcessor : MainAction ] </summary> 
+  >   >   > 
+  >   >   > * [ details 1 ]   
+  >   >   > * [ details 2 ] 
+  >   >   </details>
+  >   > 
+  >   > * [ SceneToSceneFuncSGT ]()
+  >   >   
+  >   >   >   > <details> <summary> [ SceneToSceneFuncSGT : MainAction ] </summary> 
+  >   >   >   > 
+  >   >   >   > * [ details 1 ]   
+  >   >   >   > * [ details 2 ] 
+  >   >   >   </details>
+  >   >   > 
+  >   >   >   * [ STS : SceneChangingShader ]() <!--custom ve로 바로 가기-->
+  >   >   >   * [ STS : AsyncLoadScene ]() <!--input react display 분리 개요 설명-->
 
-
-> ***
-
-
-***
-
-Overall
-* [ MyInputManager ]()
-* [ SceneProcessor ]()
-  > <details> <summary> [ SceneProcessor : MainAction ] </summary> 
-  > 
-  > > [ details 1 ]   
-  > > [ details 2 ] 
-  </details>
-
-  * [ SceneToSceneFuncSGT ]()
-    > <details> <summary> [ SceneProcessor : MainAction ] </summary> 
-    > 
-    > > [ details 1 ]   
-    > > [ details 2 ] 
-    </details>
-
-    * [ STS : SceneChangingShader ]() <!--custom ve로 바로 가기-->
-    * [ STS : AsyncLoadScene ]() <!--input react display 분리 개요 설명-->
 
 > ***
 
