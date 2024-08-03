@@ -6,7 +6,7 @@
   >
   > * [ SceneProcessor ]()
   >   
-  >   >   > <details> <summary> [ SceneProcessor : MainAction ] </summary> 
+  >   >   > <details> <summary> [ List up ] </summary> 
   >   >   > 
   >   >   > * [ details 1 ]   
   >   >   > * [ details 2 ] 
@@ -14,7 +14,7 @@
   >   > 
   >   > * [ SceneToSceneFuncSGT ]()
   >   >   
-  >   >   >   > <details> <summary> [ SceneToSceneFuncSGT : MainAction ] </summary> 
+  >   >   >   > <details> <summary> [ List up ] </summary> 
   >   >   >   > 
   >   >   >   > * [ details 1 ]   
   >   >   >   > * [ details 2 ] 
@@ -31,7 +31,7 @@
 
 * [ MapScenario ]()
 
-  >   > <details> <summary> [ MapScenario : MainAction ] </summary> 
+  >   > <details> <summary> [ List up ] </summary> 
   >   >  
   >   > * [ SceneProcessor_Map ]   
   >   > * [ btn bind ]   
@@ -44,7 +44,7 @@
   > 
   > * [ CreateStageScenario ]()
   > 
-  >   >   > <details> <summary> [ CreateStageScenario : MainAction ] </summary> 
+  >   >   > <details> <summary> [ List up ] </summary> 
   >   >   > 
   >   >   > * [ CreateStageScenario details 1 ]   
   >   >   > * [ CreateStageScenario details 2 ] 
@@ -52,7 +52,7 @@
   >   > 
   >   > * [ CreateStageScenario : CreateFloatingNode ]() <!--custom ve로 바로 가기-->
   >   >   
-  >   >   >   <details> <summary> [ CreateFloatingNode : MainAction ] </summary> 
+  >   >   >   <details> <summary> [ List up ] </summary> 
   >   >   >   
   >   >   >   * [ SetEventPos ]   
   >   >   >   * [ NodeScriptPerLevel ]   
@@ -63,7 +63,7 @@
   >   >   
   >   > * [ CreateStageScenario : CreateMapVisual ]() <!--custom ve로 바로 가기-->
   >   >   
-  >   >   >   <details> <summary> [ CreateMapVisual : MainAction ] </summary> 
+  >   >   >   <details> <summary> [ List up ] </summary> 
   >   >   >   
   >   >   >   * [ 정해진 노드 셋 ]
   >   >   >   * [ 단계적 데이터 구체화 ]     
@@ -81,7 +81,7 @@
 
   > * [ Inventory ]()
   >
-  >   > <details> <summary> [ Inventory : MainAction ] </summary> 
+  >   > <details> <summary> [ List up ] </summary> 
   >   >  
   >   > * [ 진입 및 빠져나갈때 데이터겟셋 구현 ]  
   >   > * [ input -> react -> display ] 
@@ -97,7 +97,7 @@
 * [ CampScenario ]()
 
   >    
-  >    > <details> <summary> [ CampScenario : MainAction ] </summary> 
+  >    > <details> <summary> [ List up ] </summary> 
   >    > 
   >    > * [ SceneProcessor_Camp ]   
   >    > * [ Cook Sysyte ] 
@@ -114,7 +114,7 @@
 
 * [ Scene_Shop ]()
 
-  > <details> <summary> [ ShopScenario : MainAction ] </summary> 
+  > <details> <summary> [ List up ] </summary> 
   > 
   > > [ SceneProcessor_Shop ]     
   > > [ 전용 gui 구현 ]  
