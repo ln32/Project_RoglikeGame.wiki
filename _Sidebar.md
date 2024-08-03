@@ -50,7 +50,7 @@
   >   >   > * [ CreateStageScenario details 2 ] 
   >   >   > </details>
   >   > 
-  >   > * [ CreateStageScenario : CreateFloatingNode ]() <!--custom ve로 바로 가기-->
+  >   > * [ CreateFloatingNode ]() <!--custom ve로 바로 가기-->
   >   >   
   >   >   >   <details> <summary> [ List up ] </summary> 
   >   >   >   
@@ -61,7 +61,7 @@
   >   >   >   * [ get database ]   
   >   >   >   </details>
   >   >   
-  >   > * [ CreateStageScenario : CreateMapVisual ]() <!--custom ve로 바로 가기-->
+  >   > * [ CreateMapVisual ]() <!--custom ve로 바로 가기-->
   >   >   
   >   >   >   <details> <summary> [ List up ] </summary> 
   >   >   >   
