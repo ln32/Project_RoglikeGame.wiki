@@ -2,9 +2,9 @@
 
 <details> <summary> Overall  </summary>
 
-* [ MyInputManager ]()
+* [ MyInputManager ](https://github.com/ln32/Project_RoglikeGame/wiki/MyInputManager)
 
-* [ SceneProcessor ]()
+* [ SceneProcessor ](https://github.com/ln32/Project_RoglikeGame/wiki/SceneProcessor)
   
   >   > <details> <summary> [ List up ] </summary> 
   >   > 
@@ -12,7 +12,7 @@
   >   > * [ details 2 ] 
   >   > </details>
   > 
-  > * [ SceneToSceneFuncSGT ]()
+  > * [ SceneToSceneFuncSGT ](https://github.com/ln32/Project_RoglikeGame/wiki/SceneToSceneFuncSGT)
   >   
   >   >   > <details> <summary> [ List up ] </summary> 
   >   >   > 
