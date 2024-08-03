@@ -2,9 +2,17 @@
 
 <details> <summary> Overall  </summary>
 
-  > * [ MyInputManager ]()
-  >
-  > * [ SceneProcessor ]()
+* [ MyInputManager ]()
+
+* [ SceneProcessor ]()
+  
+  >   > <details> <summary> [ List up ] </summary> 
+  >   > 
+  >   > * [ details 1 ]   
+  >   > * [ details 2 ] 
+  >   > </details>
+  > 
+  > * [ SceneToSceneFuncSGT ]()
   >   
   >   >   > <details> <summary> [ List up ] </summary> 
   >   >   > 
@@ -12,16 +20,8 @@
   >   >   > * [ details 2 ] 
   >   >   > </details>
   >   > 
-  >   > * [ SceneToSceneFuncSGT ]()
-  >   >   
-  >   >   >   > <details> <summary> [ List up ] </summary> 
-  >   >   >   > 
-  >   >   >   > * [ details 1 ]   
-  >   >   >   > * [ details 2 ] 
-  >   >   >   > </details>
-  >   >   > 
-  >   >   >   * [ Scene Shifting ]() <!--custom ve로 바로 가기-->
-  >   >   >   * [ AsyncLoadScene ]() <!--input react display 분리 개요 설명-->
+  >   >   * [ Scene Shifting ]() <!--custom ve로 바로 가기-->
+  >   >   * [ AsyncLoadScene ]() <!--input react display 분리 개요 설명-->
 
 </details>
 
