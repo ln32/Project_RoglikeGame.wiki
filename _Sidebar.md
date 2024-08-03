@@ -20,7 +20,7 @@
   >   >   >   > * [ details 2 ] 
   >   >   >   > </details>
   >   >   > 
-  >   >   >   * [ SceneChangingShader ]() <!--custom ve로 바로 가기-->
+  >   >   >   * [ Scene Shifting ]() <!--custom ve로 바로 가기-->
   >   >   >   * [ AsyncLoadScene ]() <!--input react display 분리 개요 설명-->
 
 </details>
