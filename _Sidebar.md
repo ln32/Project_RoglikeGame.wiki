@@ -20,8 +20,8 @@
   >   >   >   > * [ details 2 ] 
   >   >   >   > </details>
   >   >   > 
-  >   >   >   * [ STS : SceneChangingShader ]() <!--custom ve로 바로 가기-->
-  >   >   >   * [ STS : AsyncLoadScene ]() <!--input react display 분리 개요 설명-->
+  >   >   >   * [ SceneChangingShader ]() <!--custom ve로 바로 가기-->
+  >   >   >   * [ AsyncLoadScene ]() <!--input react display 분리 개요 설명-->
 
 </details>
 
@@ -54,22 +54,22 @@
   >   >   
   >   >   >   <details> <summary> [ CreateFloatingNode : MainAction ] </summary> 
   >   >   >   
-  >   >   >   * [ CreateFloatingNode : SetEventPos ]   
-  >   >   >   * [ CreateFloatingNode : NodeScriptPerLevel ]   
-  >   >   >   * [ CreateFloatingNode : connect road ]   
-  >   >   >   * [ CreateFloatingNode : set siluet, detail ]   
-  >   >   >   * [ CreateFloatingNode : get database ]   
+  >   >   >   * [ SetEventPos ]   
+  >   >   >   * [ NodeScriptPerLevel ]   
+  >   >   >   * [ connect road ]   
+  >   >   >   * [ set siluet, detail ]   
+  >   >   >   * [ get database ]   
   >   >   >   </details>
   >   >   
   >   > * [ CreateStageScenario : CreateMapVisual ]() <!--custom ve로 바로 가기-->
   >   >   
   >   >   >   <details> <summary> [ CreateMapVisual : MainAction ] </summary> 
   >   >   >   
-  >   >   >   * [ CreateMapVisual : 정해진 노드 셋 ]
-  >   >   >   * [ CreateMapVisual : 단계적 데이터 구체화 ]     
-  >   >   >   * [ CreateMapVisual : combine child 할당 ]     
-  >   >   >   * [ CreateMapVisual : set total data + get next layer data ]   
-  >   >   >   * [ CreateMapVisual : set event ]    
+  >   >   >   * [ 정해진 노드 셋 ]
+  >   >   >   * [ 단계적 데이터 구체화 ]     
+  >   >   >   * [ combine child 할당 ]     
+  >   >   >   * [ set total data + get next layer data ]   
+  >   >   >   * [ set event ]    
   >   >   >   </details>
   >   >   
 
@@ -83,9 +83,9 @@
   >
   >   > <details> <summary> [ Inventory : MainAction ] </summary> 
   >   >  
-  >   > * [ Inventory : 진입 및 빠져나갈때 데이터겟셋 구현 ]  
-  >   > * [ Inventory : input -> react -> display ] 
-  >   > * [ Inventory : blur 구현 ] 
+  >   > * [ 진입 및 빠져나갈때 데이터겟셋 구현 ]  
+  >   > * [ input -> react -> display ] 
+  >   > * [ blur 구현 ] 
   >   > </details>
 
 </details>
@@ -99,9 +99,9 @@
   >    
   >    > <details> <summary> [ CampScenario : MainAction ] </summary> 
   >    > 
-  >    > * [ CampScenario : SceneProcessor_Camp ]   
-  >    > * [ CampScenario : Cook Sysyte ] 
-  >    > * [ CampScenario : 전용 gui 구현 ] 
+  >    > * [ SceneProcessor_Camp ]   
+  >    > * [ Cook Sysyte ] 
+  >    > * [ 전용 gui 구현 ] 
   >    > </details>
   >  
   >  * [ Camp : Ingredient Poker ]()
@@ -116,9 +116,9 @@
 
   > <details> <summary> [ ShopScenario : MainAction ] </summary> 
   > 
-  > > [ ShopScenario : SceneProcessor_Shop ]     
-  > > [ ShopScenario : 전용 gui 구현 ]  
-  > > [ ShopScenario : 구입 및 판매 동전 이펙트 관리(외부링크) ]()  
+  > > [ SceneProcessor_Shop ]     
+  > > [ 전용 gui 구현 ]  
+  > > [ 구입 및 판매 동전 이펙트 관리(외부링크) ]()  
   > </details>
 
 </details>
