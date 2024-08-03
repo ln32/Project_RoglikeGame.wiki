@@ -1,4 +1,4 @@
-# CreateFloatingNode
+# (tempstate)SceneToSceneFuncSGT 
 1. 배경
     > 게임 내에서 노드 간의 관계를 설정하고, 각 노드의 이벤트와 지형 데이터를 관리합니다. 
 
