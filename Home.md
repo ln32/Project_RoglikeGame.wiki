@@ -6,7 +6,7 @@
   >
   > * [ SceneProcessor ]()
   >   
-  >   >   > <details> <summary> [ SceneProcessor : MainAction ] </summary> 
+  >   >   > <details> <summary> [ SceneProcessor Overview ] </summary> 
   >   >   > 
   >   >   > * [ details 1 ]   
   >   >   > * [ details 2 ] 
@@ -14,7 +14,7 @@
   >   > 
   >   > * [ SceneToSceneFuncSGT ]()
   >   >   
-  >   >   >   > <details> <summary> [ SceneToSceneFuncSGT : MainAction ] </summary> 
+  >   >   >   > <details> <summary> [ SceneToSceneFuncSGT Overview ] </summary> 
   >   >   >   > 
   >   >   >   > * [ details 1 ]   
   >   >   >   > * [ details 2 ] 
