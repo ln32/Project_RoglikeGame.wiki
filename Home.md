@@ -79,14 +79,14 @@
 
 <details> <summary> Inventory </summary>
 
-  > * [ Inventory ]()
-  >
-  >   > <details> <summary> [ List up ] </summary> 
-  >   >  
-  >   > * [ 진입 및 빠져나갈때 데이터겟셋 구현 ]  
-  >   > * [ input -> react -> display ] 
-  >   > * [ blur 구현 ] 
-  >   > </details>
+* [ Inventory ]()
+
+  > <details> <summary> [ List up ] </summary> 
+  >  
+  > * [ 진입 및 빠져나갈때 데이터겟셋 구현 ]  
+  > * [ input -> react -> display ] 
+  > * [ blur 구현 ] 
+  > </details>
 
 </details>
 
