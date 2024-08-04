@@ -8,8 +8,8 @@
   
   >   > <details> <summary> [ List up ] </summary> 
   >   > 
-  >   > * [ details 1 ]   
-  >   > * [ details 2 ] 
+  >   > * [ SceneChange ]   
+  >   > * [ InvenFuncSet ] 
   >   > </details>
   > 
   > * [ SceneToSceneFuncSGT ](https://github.com/ln32/Project_RoglikeGame/wiki/SceneToSceneFuncSGT)
