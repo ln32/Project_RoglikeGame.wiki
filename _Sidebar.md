@@ -8,16 +8,16 @@
   >   
   >   >   > <details> <summary> [ List up ] </summary> 
   >   >   > 
-  >   >   > * [ ArriveScene ]   
-  >   >   > * [ ExitScene ] 
+  >   >   > * ArriveScene   
+  >   >   > * ExitScene 
   >   >   > </details>
   >   > 
   >   > * [ SceneToSceneFuncSGT ]()
   >   >   
   >   >   >   > <details> <summary> [ List up ] </summary> 
   >   >   >   > 
-  >   >   >   > * [ SceneChange ]   
-  >   >   >   > * [ InvenFuncSet ] 
+  >   >   >   > * SceneChange    
+  >   >   >   > * InvenFuncSet 
   >   >   >   > </details>
   >   >   > 
   >   >   >   * [ Scene Shifting ]() <!--custom ve로 바로 가기-->
@@ -33,12 +33,12 @@
 
   >   > <details> <summary> [ List up ] </summary> 
   >   >  
-  >   > * [ SceneProcessor_Map ]   
-  >   > * [ btn bind ]   
-  >   > * [ light Shading ] 
-  >   > * [ Data Ctrl ] 
-  >   > * [ reduce batch ] 
-  >   > * [ custom Shaders ] 
+  >   > * SceneProcessor_Map
+  >   > * btn bind
+  >   > * light Shading
+  >   > * Data Ctrl
+  >   > * reduce batch
+  >   > * custom Shaders
   >   > </details>
   >  
   > 
