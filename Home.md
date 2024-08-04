@@ -16,8 +16,8 @@
   >   
   >   >   > <details> <summary> [ List up ] </summary> 
   >   >   > 
-  >   >   > * [ details 1 ]   
-  >   >   > * [ details 2 ] 
+  >   >   > * [ SceneChange ]   
+  >   >   > * [ InvenFuncSet ] 
   >   >   > </details>
   >   > 
   >   >   * [ Scene Shifting ]() <!--custom ve로 바로 가기-->
