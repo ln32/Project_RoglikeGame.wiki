@@ -86,9 +86,10 @@
 
   > <details> <summary> [ List up ] </summary> 
   >  
-  > * [ 진입 및 빠져나갈때 데이터겟셋 구현 ]  
-  > * [ input -> react -> display ] 
-  > * [ blur 구현 ] 
+  > * Drag Drop System
+  > 
+  > * Load & Upload with Item Data
+  > * Blur Background Texture
   > </details>
 
 </details>
