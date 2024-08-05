@@ -1,9 +1,9 @@
-# (tempstate)SceneToSceneFuncSGT 
+# SceneToSceneFuncSGT 
 
 ![SceneProcessor_Default](https://github.com/user-attachments/assets/1b8a6445-afc4-4d93-866a-0fc76d73cf2c)
 
 
-### 1. SceneChange
+### 1. play ArriveShader & ExitShader 
 
 > 1. 씬 전환 시 게임이 정지하는 현상을 최소화 하기 위해 구현
 > 2. 전환 시 모든 이벤트 추가는 동적으로 가능하게 하며, 현재 순서는 아래와 같다
