@@ -20,7 +20,7 @@
   >   >   > * [ Play ExitShader with Async Loading ] 
   >   >   > </details>
   >   >  
-  >   >   * [ Custom Shader : Scene Change ](https://github.com/ln32/Custom-Visual-Effect#1-CustomVoronoi)
+  >   >   * [ Custom Shader : Scene Change ](https://github.com/ln32/Custom-Visual-Effect#3-FogEffect_SceneChange)
 
 * [ Drag Drop Sysytem](https://github.com/ln32/Project_RoglikeGame/wiki/DragDropSystem)
   
@@ -56,7 +56,7 @@
   >   > * [ Light Shading ] 
   >   > * [ Data Ctrl ]
   >   > * [ Reduce Batch ] 
-  >   > * [ Custom Shader : CustomVoronoi ](https://github.com/ln32/Custom-Visual-Effect)
+  >   > * [ Custom Shader : CustomVoronoi ](https://github.com/ln32/Custom-Visual-Effect#1-CustomVoronoi)
   >   > </details>
   >  
   > 
@@ -143,7 +143,7 @@
   > 
   > > * SceneProcessor_Shop   
   > > * RBD : ItemInfo 
-  > > * [ Custom Particle: PopGainEffect ](https://github.com/ln32/Custom-Visual-Effect)
+  > > * [ Custom Particle: PopGainEffect ](https://github.com/ln32/Custom-Visual-Effect#2-PopGainEffect)
   > </details>
 
 </details>
