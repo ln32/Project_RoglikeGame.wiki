@@ -2,26 +2,25 @@
 
 <details> <summary> Overall  </summary>
 
-* [ MyInputManager ](https://github.com/ln32/Project_RoglikeGame/wiki/MyInputManager)
+* [ MyInputManager ](https://github.com/ln32/Project_RoglikeGame/wiki/MyInputManager) <!-- input react display 분리 -->
 
 * [ SceneProcessor ](https://github.com/ln32/Project_RoglikeGame/wiki/SceneProcessor)
   
   >   > <details> <summary> [ List up ] </summary> 
   >   > 
-  >   > * [ SceneChange ]   
-  >   > * [ InvenFuncSet ] 
+  >   > * Arrive Scene ( = on init )
+  >   > * Exit Scene ( = on destory )
   >   > </details>
   > 
   > * [ SceneToSceneFuncSGT ](https://github.com/ln32/Project_RoglikeGame/wiki/SceneToSceneFuncSGT)
   >   
   >   >   > <details> <summary> [ List up ] </summary> 
   >   >   > 
-  >   >   > * [ SceneChange ]   
-  >   >   > * [ InvenFuncSet ] 
+  >   >   > * [ Play ArriveShader ]   
+  >   >   > * [ Play ExitShader with Async Loading ] 
   >   >   > </details>
   >   > 
-  >   >   * [ Scene Shifting ]() <!--custom ve로 바로 가기-->
-  >   >   * [ AsyncLoadScene ]() <!--input react display 분리 개요 설명-->
+  >   >   * [ Scene Shifting Shader ]() <!--custom ve로 바로 가기-->
 
 </details>
 
@@ -34,11 +33,11 @@
   >   > <details> <summary> [ List up ] </summary> 
   >   >  
   >   > * [ SceneProcessor_Map ]   
-  >   > * [ btn bind ]   
-  >   > * [ light Shading ] 
-  >   > * [ Data Ctrl ] 
-  >   > * [ reduce batch ] 
-  >   > * [ custom Shaders ] 
+  >   > * [ Btn bind ]    <!-- over event 관리 -->
+  >   > * [ Light Shading ] 
+  >   > * [ Data Ctrl ]
+  >   > * [ Reduce Batch ] 
+  >   > * [ Custom Shaders ] 
   >   > </details>
   >  
   > 
@@ -46,32 +45,34 @@
   > 
   >   >   > <details> <summary> [ List up ] </summary> 
   >   >   > 
-  >   >   > * [ Cs details 1 ]   
+  >   >   > * Class TouchableNode
+  >   >   > * Class EventNodeDataToPlace 
+  >   >   > * New & Load Game
+  >   >   > * ProgressMap
   >   >   > * [ Cs details 2 ] 
   >   >   > </details>
   >   >   
-  >   > * [ EventNodeDataToPlace ]()
   >   > 
-  >   > * [ CreateFloatingNode ]() <!--custom ve로 바로 가기-->
+  >   > * [ CreateFloatingNode ]() <!--  -->
   >   >   
   >   >   >   <details> <summary> [ List up ] </summary> 
   >   >   >   
-  >   >   >   * [ SetEventPos ]   
-  >   >   >   * [ NodeScriptPerLevel ]   
-  >   >   >   * [ connect road ]   
-  >   >   >   * [ set siluet, detail ]   
-  >   >   >   * [ get database ]   
+  >   >   >   * Build Foundation Data totally
+  >   >   >   * Build Detailed Data
+  >   >   >   * Get Stem Data  
+  >   >   >   * Get Leaf Data  
+
+
   >   >   >   </details>
   >   >   
   >   > * [ CreateMapVisual ]() <!--custom ve로 바로 가기-->
   >   >   
   >   >   >   <details> <summary> [ List up ] </summary> 
   >   >   >   
-  >   >   >   * [ 정해진 노드 셋 ]
-  >   >   >   * [ 단계적 데이터 구체화 ]     
-  >   >   >   * [ combine child 할당 ]     
-  >   >   >   * [ set total data + get next layer data ]   
-  >   >   >   * [ set event ]    
+  >   >   >   * Set Event Pos
+  >   >   >   * Connect Road  
+  >   >   >   * Set node to detailed
+  >   >   >   * Instantiate Siluet Node
   >   >   >   </details>
   >   >   
 
