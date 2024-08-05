@@ -88,6 +88,7 @@
   >   >   >   * Set Event Pos
   >   >   >   * Connect Road  
   >   >   >   * Set node to detailed
+  >   >   >   * Set Background Sprites
   >   >   >   * Instantiate Siluet Node
   >   >   >   </details>
   >   >   
