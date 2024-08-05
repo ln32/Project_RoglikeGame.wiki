@@ -22,6 +22,25 @@
   >   > 
   >   >   * [ Scene Shifting Shader ]() <!--custom ve로 바로 가기-->
 
+* [ Drag Drop Sysytem](https://github.com/ln32/Project_RoglikeGame/wiki/DragDropSystem)
+  
+  >   > <details> <summary> [ List up ] </summary> 
+  >   > 
+  >   > * Interface iDragDropObject ( = DDO )
+  >   > * Interface iResponseByDrop ( = RDB )
+  >   > * Interface iInvenSlot
+  >   > * Interface iRDB_DDO_Manager ( = RDM )
+  >   >
+  >   >    > 
+  >   >    >   * RDM : Event_Swap Item
+  >   >    >   * RDM : Event_Enhance Item
+  >   >    >   * RDM : Event_Equip Item
+  >   >    >   * RDM : Event_Spend Item
+  >   >    >   * RDM : Event_Consume Item
+  >   >    >   * RDM : Event_Consume Item
+  >   > </details>
+
+
 </details>
 
 > ***
@@ -86,9 +105,8 @@
 
   > <details> <summary> [ List up ] </summary> 
   >  
-  > * Drag Drop System
-  > 
-  > * Load & Upload with Item Data
+
+  > * Load GUI & Upload with Item Data
   > * Blur Background Texture
   > </details>
 
@@ -104,11 +122,21 @@
   >    > <details> <summary> [ List up ] </summary> 
   >    > 
   >    > * [ SceneProcessor_Camp ]   
-  >    > * [ Cook Sysyte ] 
-  >    > * [ 전용 gui 구현 ] 
+  >    > * [ Cook Sysytem ] 
+  >    > * [ RBD : Ingredient Slot ] 
   >    > </details>
   >  
   >  * [ Camp : Ingredient Poker ]()
+  >   
+  >   > <details> <summary> [ List up ] </summary> 
+  >   >  
+  >   > * [ SceneProcessor_Map ]   
+  >   > * [ Btn bind ]    <!-- over event 관리 -->
+  >   > * [ Light Shading ] 
+  >   > * [ Data Ctrl ]
+  >   > * [ Reduce Batch ] 
+  >   > * [ Custom Shaders ] 
+  >   > </details>
 
 </details>
 
