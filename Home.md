@@ -16,8 +16,8 @@
   >   
   >   >   > <details> <summary> [ List up ] </summary> 
   >   >   > 
-  >   >   > * [ Play ArriveShader ]   
-  >   >   > * [ Play ExitShader with Async Loading ] 
+  >   >   > * Play Arrive Shader
+  >   >   > * Play ExitShader with Async Loading
   >   >   > </details>
   >   >  
   >   >   * [ Custom Shader : Scene Change ](https://github.com/ln32/Custom-Visual-Effect#3-FogEffect_SceneChange)
@@ -51,11 +51,11 @@
 
   >   > <details> <summary> [ List up ] </summary> 
   >   >  
-  >   > * [ SceneProcessor_Map ]   
-  >   > * [ Btn bind ]    <!-- over event 관리 -->
-  >   > * [ Light Shading ] 
-  >   > * [ Data Ctrl ]
-  >   > * [ Reduce Batch ] 
+  >   > * SceneProcessor_Map  
+  >   > * Btn bind  <!-- over event 관리 -->
+  >   > * Light Shading
+  >   > * Data Ctrl
+  >   > * Reduce Batch
   >   > * [ Custom Shader : CustomVoronoi ](https://github.com/ln32/Custom-Visual-Effect#1-CustomVoronoi)
   >   > </details>
   >  
