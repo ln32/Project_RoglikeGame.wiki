@@ -96,7 +96,7 @@
 
 > ***
 
-<details> <summary> Scene_Shop </summary>
+<details> <summary> Scene_Camp </summary>
 
 * [ CampScenario ]()
 
