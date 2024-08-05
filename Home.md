@@ -141,9 +141,9 @@
 
   > <details> <summary> [ List up ] </summary> 
   > 
-  > > SceneProcessor_Shop   
-  > > RBD : ItemInfo 
-  > > [ Custom Particle: PopGainEffect ](https://github.com/ln32/Custom-Visual-Effect)
+  > > * SceneProcessor_Shop   
+  > > * RBD : ItemInfo 
+  > > * [ Custom Particle: PopGainEffect ](https://github.com/ln32/Custom-Visual-Effect)
   > </details>
 
 </details>
