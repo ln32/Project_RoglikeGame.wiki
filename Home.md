@@ -49,6 +49,8 @@
   >   >   > * [ Cs details 1 ]   
   >   >   > * [ Cs details 2 ] 
   >   >   > </details>
+  >   >   
+  >   > * [ EventNodeDataToPlace ]()
   >   > 
   >   > * [ CreateFloatingNode ]() <!--custom ve로 바로 가기-->
   >   >   
