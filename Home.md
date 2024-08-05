@@ -122,7 +122,7 @@
   >    > * RBD : Ingredient Slot
   >    > </details>
   >  
-  >  * [ Camp : Ingredient Poker ]()
+  > * [ Camp : Ingredient Poker ]()
   >   
   >   > <details> <summary> [ List up ] </summary> 
   >   >  
