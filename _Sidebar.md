@@ -2,26 +2,44 @@
 
 <details> <summary> Overall  </summary>
 
-  > * [ MyInputManager ]()
-  >
-  > * [ SceneProcessor ]()
+* [ MyInputManager ](https://github.com/ln32/Project_RoglikeGame/wiki/MyInputManager) <!-- input react display 분리 -->
+
+* [ SceneProcessor ](https://github.com/ln32/Project_RoglikeGame/wiki/SceneProcessor)
+  
+  >   > <details> <summary> [ List up ] </summary> 
+  >   > 
+  >   > * Arrive Scene ( = on init )
+  >   > * Exit Scene ( = on destory )
+  >   > </details>
+  > 
+  > * [ SceneToSceneFuncSGT ](https://github.com/ln32/Project_RoglikeGame/wiki/SceneToSceneFuncSGT)
   >   
   >   >   > <details> <summary> [ List up ] </summary> 
   >   >   > 
-  >   >   > * ArriveScene   
-  >   >   > * ExitScene 
+  >   >   > * [ Play ArriveShader ]   
+  >   >   > * [ Play ExitShader with Async Loading ] 
   >   >   > </details>
+  >   >  
+  >   >   * [ Custom Shader : Scene Change ](https://github.com/ln32/Custom-Visual-Effect)
+
+* [ Drag Drop Sysytem](https://github.com/ln32/Project_RoglikeGame/wiki/DragDropSystem)
+  
+  >   > <details> <summary> [ List up ] </summary> 
   >   > 
-  >   > * [ SceneToSceneFuncSGT ]()
-  >   >   
-  >   >   >   > <details> <summary> [ List up ] </summary> 
-  >   >   >   > 
-  >   >   >   > * SceneChange    
-  >   >   >   > * InvenFuncSet 
-  >   >   >   > </details>
-  >   >   > 
-  >   >   >   * [ Scene Shifting ]() <!--custom ve로 바로 가기-->
-  >   >   >   * [ AsyncLoadScene ]() <!--input react display 분리 개요 설명-->
+  >   > * Interface iDragDropObject ( = DDO )
+  >   > * Interface iResponseByDrop ( = RDB )
+  >   > * Interface iInvenSlot
+  >   > * Interface iRDB_DDO_Manager ( = RDM )
+  >   >
+  >   >    > 
+  >   >    >   * RDM : Event_Swap Item
+  >   >    >   * RDM : Event_Enhance Item
+  >   >    >   * RDM : Event_Equip Item
+  >   >    >   * RDM : Event_Spend Item
+  >   >    >   * RDM : Event_Consume Item
+  >   >    >   * RDM : Event_Consume Item
+  >   > </details>
+
 
 </details>
 
@@ -33,12 +51,12 @@
 
   >   > <details> <summary> [ List up ] </summary> 
   >   >  
-  >   > * SceneProcessor_Map
-  >   > * btn bind
-  >   > * light Shading
-  >   > * Data Ctrl
-  >   > * reduce batch
-  >   > * custom Shaders
+  >   > * [ SceneProcessor_Map ]   
+  >   > * [ Btn bind ]    <!-- over event 관리 -->
+  >   > * [ Light Shading ] 
+  >   > * [ Data Ctrl ]
+  >   > * [ Reduce Batch ] 
+  >   > * [ Custom Shader : CustomVoronoi ](https://github.com/ln32/Custom-Visual-Effect)
   >   > </details>
   >  
   > 
@@ -46,30 +64,31 @@
   > 
   >   >   > <details> <summary> [ List up ] </summary> 
   >   >   > 
-  >   >   > * [ Cs details 1 ]   
-  >   >   > * [ Cs details 2 ] 
+  >   >   > * Class TouchableNode
+  >   >   > * Class EventNodeDataToPlace 
+  >   >   > * New & Load Game
+  >   >   > * ProgressMap
   >   >   > </details>
+  >   >   
   >   > 
-  >   > * [ CreateFloatingNode ]() <!--custom ve로 바로 가기-->
+  >   > * [ CreateFloatingNode ]() <!--  -->
   >   >   
   >   >   >   <details> <summary> [ List up ] </summary> 
   >   >   >   
-  >   >   >   * [ SetEventPos ]   
-  >   >   >   * [ NodeScriptPerLevel ]   
-  >   >   >   * [ connect road ]   
-  >   >   >   * [ set siluet, detail ]   
-  >   >   >   * [ get database ]   
+  >   >   >   * Build Foundation Data totally
+  >   >   >   * Build Detailed Data
+  >   >   >   * Get Stem Data  
+  >   >   >   * Get Leaf Data  
   >   >   >   </details>
   >   >   
   >   > * [ CreateMapVisual ]() <!--custom ve로 바로 가기-->
   >   >   
   >   >   >   <details> <summary> [ List up ] </summary> 
   >   >   >   
-  >   >   >   * [ 정해진 노드 셋 ]
-  >   >   >   * [ 단계적 데이터 구체화 ]     
-  >   >   >   * [ combine child 할당 ]     
-  >   >   >   * [ set total data + get next layer data ]   
-  >   >   >   * [ set event ]    
+  >   >   >   * Set Event Pos
+  >   >   >   * Connect Road  
+  >   >   >   * Set node to detailed
+  >   >   >   * Instantiate Siluet Node
   >   >   >   </details>
   >   >   
 
@@ -79,32 +98,38 @@
 
 <details> <summary> Inventory </summary>
 
-  > * [ Inventory ]()
-  >
-  >   > <details> <summary> [ List up ] </summary> 
-  >   >  
-  >   > * [ 진입 및 빠져나갈때 데이터겟셋 구현 ]  
-  >   > * [ input -> react -> display ] 
-  >   > * [ blur 구현 ] 
-  >   > </details>
+* [ Inventory ]()
+
+  > * Load GUI & Upload with Item Data
+  > * Blur Background Texture
+  > * RBD : Equip Slot
+  > * RBD : Consume Item
+  > </details>
 
 </details>
 
 > ***
 
-<details> <summary> Scene_Shoprio </summary>
+<details> <summary> Scene_Camp </summary>
 
 * [ CampScenario ]()
 
   >    
   >    > <details> <summary> [ List up ] </summary> 
   >    > 
-  >    > * [ SceneProcessor_Camp ]   
-  >    > * [ Cook Sysyte ] 
-  >    > * [ 전용 gui 구현 ] 
+  >    > * SceneProcessor_Camp
+  >    > * Cook Sysytem
+  >    > * RBD : Ingredient Slot
   >    > </details>
   >  
   >  * [ Camp : Ingredient Poker ]()
+  >   
+  >   > <details> <summary> [ List up ] </summary> 
+  >   >  
+  >   > * Event : Add Ingredient Item  
+  >   > * Event : Reset
+  >   > * Event : Cook Func
+  >   > </details>
 
 </details>
 
@@ -116,9 +141,9 @@
 
   > <details> <summary> [ List up ] </summary> 
   > 
-  > > [ SceneProcessor_Shop ]     
-  > > [ 전용 gui 구현 ]  
-  > > [ 구입 및 판매 동전 이펙트 관리(외부링크) ]()  
+  > > * SceneProcessor_Shop   
+  > > * RBD : ItemInfo 
+  > > * [ Custom Particle: PopGainEffect ](https://github.com/ln32/Custom-Visual-Effect)
   > </details>
 
 </details>
