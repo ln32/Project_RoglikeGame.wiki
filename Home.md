@@ -20,7 +20,7 @@
   >   >   > * [ Play ExitShader with Async Loading ] 
   >   >   > </details>
   >   >  
-  >   >   * [ Custom Shader : Scene Change ](https://github.com/ln32/Custom-Visual-Effect)
+  >   >   * [ Custom Shader : Scene Change ](https://github.com/ln32/Custom-Visual-Effect#1-CustomVoronoi)
 
 * [ Drag Drop Sysytem](https://github.com/ln32/Project_RoglikeGame/wiki/DragDropSystem)
   
