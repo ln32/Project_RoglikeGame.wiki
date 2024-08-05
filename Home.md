@@ -19,8 +19,8 @@
   >   >   > * [ Play ArriveShader ]   
   >   >   > * [ Play ExitShader with Async Loading ] 
   >   >   > </details>
-  >   > 
-  >   >   * [ Scene Shifting Shader ]() <!--custom ve로 바로 가기-->
+  >   >  
+  >   >   * [ Custom Shader : Scene Change ](https://github.com/ln32/Custom-Visual-Effect)
 
 * [ Drag Drop Sysytem](https://github.com/ln32/Project_RoglikeGame/wiki/DragDropSystem)
   
@@ -56,7 +56,7 @@
   >   > * [ Light Shading ] 
   >   > * [ Data Ctrl ]
   >   > * [ Reduce Batch ] 
-  >   > * [ Custom Shaders ] 
+  >   > * [ Custom Shader : CustomVoronoi ](https://github.com/ln32/Custom-Visual-Effect)
   >   > </details>
   >  
   > 
@@ -68,7 +68,6 @@
   >   >   > * Class EventNodeDataToPlace 
   >   >   > * New & Load Game
   >   >   > * ProgressMap
-  >   >   > * [ Cs details 2 ] 
   >   >   > </details>
   >   >   
   >   > 
@@ -102,12 +101,11 @@
 <details> <summary> Inventory </summary>
 
 * [ Inventory ]()
-
-  > <details> <summary> [ List up ] </summary> 
-  >  
-
+  > 
   > * Load GUI & Upload with Item Data
   > * Blur Background Texture
+  > * RBD : Equip Slot
+  > * RBD : Consume Item
   > </details>
 
 </details>
@@ -121,21 +119,18 @@
   >    
   >    > <details> <summary> [ List up ] </summary> 
   >    > 
-  >    > * [ SceneProcessor_Camp ]   
-  >    > * [ Cook Sysytem ] 
-  >    > * [ RBD : Ingredient Slot ] 
+  >    > * SceneProcessor_Camp
+  >    > * Cook Sysytem
+  >    > * RBD : Ingredient Slot
   >    > </details>
   >  
   >  * [ Camp : Ingredient Poker ]()
   >   
   >   > <details> <summary> [ List up ] </summary> 
   >   >  
-  >   > * [ SceneProcessor_Map ]   
-  >   > * [ Btn bind ]    <!-- over event 관리 -->
-  >   > * [ Light Shading ] 
-  >   > * [ Data Ctrl ]
-  >   > * [ Reduce Batch ] 
-  >   > * [ Custom Shaders ] 
+  >   > * Event : Add Ingredient Item  
+  >   > * Event : Reset
+  >   > * Event : Cook Func
   >   > </details>
 
 </details>
@@ -148,9 +143,9 @@
 
   > <details> <summary> [ List up ] </summary> 
   > 
-  > > [ SceneProcessor_Shop ]     
-  > > [ 전용 gui 구현 ]  
-  > > [ 구입 및 판매 동전 이펙트 관리(외부링크) ]()  
+  > > SceneProcessor_Shop   
+  > > RBD : ItemInfo 
+  > > [ Custom Particle: PopGainEffect ](https://github.com/ln32/Custom-Visual-Effect)
   > </details>
 
 </details>
