@@ -79,8 +79,6 @@
   >   >   >   * Build Detailed Data
   >   >   >   * Get Stem Data  
   >   >   >   * Get Leaf Data  
-
-
   >   >   >   </details>
   >   >   
   >   > * [ CreateMapVisual ]() <!--custom ve로 바로 가기-->
