@@ -101,7 +101,7 @@
 <details> <summary> Inventory </summary>
 
 * [ Inventory ]()
-  > 
+
   > * Load GUI & Upload with Item Data
   > * Blur Background Texture
   > * RBD : Equip Slot
