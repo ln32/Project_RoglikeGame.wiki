@@ -16,8 +16,8 @@
   >   
   >   >   > <details> <summary> [ List up ] </summary> 
   >   >   > 
-  >   >   > * [ Play ArriveShader ]   
-  >   >   > * [ Play ExitShader with Async Loading ] 
+  >   >   > * [ Arrive Progress ]   
+  >   >   > * [ Exit Progress ] 
   >   >   > </details>
   >   >  
   >   >   * [ Custom Shader : Scene Change ](https://github.com/ln32/Custom-Visual-Effect)
