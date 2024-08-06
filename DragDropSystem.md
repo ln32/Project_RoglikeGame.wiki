@@ -52,12 +52,12 @@
     3. 또한 해당 슬롯들은 OnClick Event 시 ItemInfo를 리턴하면서 본인에게 할당 된 ItemUnit Data를 Info Data GUI에 게시를 구현했다.
 
 
-# InputManager
+# iRDB_DDO_Manager (= RDM)
 
 ![DDO_4](https://github.com/user-attachments/assets/36a83c32-de5a-4e1c-be3b-5316335af782)
 
 1. 배경
-    > 일관된 입력 관리를 위해 구현
+    > 일관된 RBD DDO 상호관 이벤트 처리를 위해 구현
 
 2. 기능 
     1. RDM은 모든 DDO & RBD 를 가지고있는 Canvas들을 자식으로 가지고있다.
