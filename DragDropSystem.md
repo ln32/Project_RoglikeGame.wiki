@@ -40,6 +40,9 @@
 
 
 # iResponseByDrop (= RDB)
+
+![guiRBD](https://github.com/user-attachments/assets/344b518b-c91f-4328-959e-4e0645506e8a)
+
 1. 배경
     > Drag & Drop 시나리오의 도착점이 될 GUI들에게 해당 컴포넌트 부여한다.
 
