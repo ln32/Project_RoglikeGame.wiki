@@ -39,6 +39,18 @@
     5. 만약 드래그를 시작했을 경우 해당 GUI는 화면 가장 위로 띄워지며 커서의 위치랑 계속 동기화 하여 커서를 따라다니도록 구현한다.
 
 
+# iResponseByDrop (= RDB)
+1. 배경
+    > Drag & Drop 시나리오의 도착점이 될 GUI들에게 해당 컴포넌트 부여한다.
+
+2. 기능
+    1. 이 컴포넌트들은 커서가 OnOver됬을 때, 만약 DDO.OnDragStart를 만족한다면 약한 focus효과를 추가한다.
+    2. 기본적으로 Sell Item Zone, Purchase Item Zone, Enhance Item Zone 등등은 항목을 가진다.
+    3. focus를 띄울 때 각각의 RBD는 본인의 조건과 비교하여 알맞은 이펙트를 띄운다.
+        → ex) RBD_onlySkill에 Equipment Item 을 Drag & Drop한다면 불가능하다는 effect를 띄움
+    
+5. 해당 조건판단은 일단은 RDM에 실려있습니다, 씬마다 다른 조건이 나와야할수도 있다봐서 RDM에 했지만 결국 씬마다 다른 상황이 나오진 않아서 회의적.
+
 # iInvenSlot
 
 ![DDO_3](https://github.com/user-attachments/assets/82535125-5152-426d-8995-cd75bada7af0)
