@@ -10,6 +10,7 @@
   >   > 
   >   > * Arrive Scene ( = on init )
   >   > * Exit Scene ( = on destory )
+  >   > * Inven Set ( = on Arrive & Exit )
   >   > </details>
   > 
   > * [ SceneToSceneFuncSGT ](https://github.com/ln32/Project_RoglikeGame/wiki/SceneToSceneFuncSGT)
