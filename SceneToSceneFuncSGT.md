@@ -18,12 +18,3 @@
 >     >   7. 요청 후, 입력 상호작용 활성화를 요청
 > 3. 위와 같은 구조로 개발하며, Delegate&Event 문법에 대한 위험성과 활용성을 이해
 
-
-
-### 2. InvenFuncSet
-
-> 1. 해당 싱글톤이 활성화 되어있는 SceneProcessor이라면 Scene 시작과 동시에 상호작용
-> 2. 상호작용 시, 현재 Inven GUI Manager에 접근 및 InvenDataSingleton 데이터와 동기화
-> 3. 또한, 해당 데이터를 ItemDataSet과 비교하여 GUI_ItemUnit을 생성
-> 4. 즉, Inventory GUI가 활성화 되야하는 Scene으로 접근 시 해당 FuncSet만 구현되어 있다면
-> 생성 및 상호작용 가능하다.
