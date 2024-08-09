@@ -18,7 +18,8 @@
 
   > 1. 인자로 returnFunc을 받고 코루틴을 실행
   > 2. 미리 설정된 meterial의 특정 shader 변수 값을 설정된 시간만큼 0 -> 1로 수정
-  >   > 동시에 참조중인 AsycLoadScene.LoadScene_Asyc(string target)을 호출
+  > 
+  >     동시에 참조중인 AsycLoadScene.LoadScene_Asyc(string target)을 호출
   > 
   >             asyncLoad = SceneManager.LoadSceneAsync(target); 
   >             asyncLoad.allowSceneActivation = false;
@@ -27,4 +28,4 @@
   >                 yield return WaitForSeconds;
   > 
   > 
-  > 3. 시간 후 할당된 returnFunc를 호출.
+  > 3. 시간 후 할당된 returnFunc를 호출
