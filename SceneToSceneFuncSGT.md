@@ -3,18 +3,10 @@
 ![SceneProcessor_Default](https://github.com/user-attachments/assets/1b8a6445-afc4-4d93-866a-0fc76d73cf2c)
 
 
-### 1. play ArriveShader & ExitShader 
+### play ArriveShader & ExitShader ( Action _returnFunc )
 
-> 1. 씬 전환 시 게임이 정지하는 현상을 최소화 하기 위해 구현
-> 2. 전환 시 모든 이벤트 추가는 동적으로 가능하게 하며, 현재 순서는 아래와 같다
->
->     >   1. 입력 상호작용 비활성화  
->     >   2. 목표 씬으로의 비동기적 로딩 시작 (AsyncLoadScene, ALS)
->     >   3. 동시에, 화면 전환 연출 시작 (SceneToSceneFunc, STS)
->     >   4. 연출 중, 기존 맵의 오브젝트들은 비활성화
->     >   5. 만약 화면 전환 연출이 끝났을 때 씬 로드가 끝났다면 바로 다음씬으로 화면전환
->     >    ( STS ←→ ALS )
->     >   6. 다음씬에서,  SceneToSceneFunc(STS)가 존재한다면 해당 싱글톤에게 화면연출을 요청
->     >   7. 요청 후, 입력 상호작용 활성화를 요청
-> 3. 위와 같은 구조로 개발하며, Delegate&Event 문법에 대한 위험성과 활용성을 이해
+> 1. 인자로 returnFunc을 받고 코루틴을 실행
+> 2. 미리 설정된 meterial의 특정 shader 변수 값을 설정된 시간만큼 0 -> 1로 수정
+> 3. 시간 후 할당된 returnFunc를 호출.
 
+    > 즉, 화면 전환 후 처리할 함수 실행 ( 데이터 업로드 등등 )
