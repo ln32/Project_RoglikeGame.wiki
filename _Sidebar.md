@@ -4,6 +4,24 @@
 
 * [ MyInputManager ](https://github.com/ln32/Project_RoglikeGame/wiki/MyInputManager) <!-- input react display 분리 -->
 
+* [ Drag Drop Sysytem](https://github.com/ln32/Project_RoglikeGame/wiki/DragDropSystem)
+  
+  >   > <details> <summary> [ List up ] </summary> 
+  >   > 
+  >   > * Interface iDragDropObject ( = DDO )
+  >   > * Interface iResponseByDrop ( = RDB )
+  >   > * Interface iInvenSlot ( = DDO && RDB )
+  >   > * Interface iRDB_DDO_Manager ( = RDM )
+  >   >
+  >   >    > 
+  >   >    >   * RDM : Event_Swap Item
+  >   >    >   * RDM : Event_Enhance Item
+  >   >    >   * RDM : Event_Equip Item
+  >   >    >   * RDM : Event_Spend Item
+  >   >    >   * RDM : Event_Consume Item
+  >   >    >   * RDM : Event_Consume Item
+  >   > </details>
+
 * [ SceneProcessor ](https://github.com/ln32/Project_RoglikeGame/wiki/SceneProcessor)
   
   >   > <details> <summary> [ List up ] </summary> 
@@ -22,24 +40,6 @@
   >   >   > </details>
   >   >  
   >   >   * [ Custom Shader : Scene Change ](https://github.com/ln32/Custom-Visual-Effect)
-
-* [ Drag Drop Sysytem](https://github.com/ln32/Project_RoglikeGame/wiki/DragDropSystem)
-  
-  >   > <details> <summary> [ List up ] </summary> 
-  >   > 
-  >   > * Interface iDragDropObject ( = DDO )
-  >   > * Interface iResponseByDrop ( = RDB )
-  >   > * Interface iInvenSlot
-  >   > * Interface iRDB_DDO_Manager ( = RDM )
-  >   >
-  >   >    > 
-  >   >    >   * RDM : Event_Swap Item
-  >   >    >   * RDM : Event_Enhance Item
-  >   >    >   * RDM : Event_Equip Item
-  >   >    >   * RDM : Event_Spend Item
-  >   >    >   * RDM : Event_Consume Item
-  >   >    >   * RDM : Event_Consume Item
-  >   > </details>
 
 
 </details>
