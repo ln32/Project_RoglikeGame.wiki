@@ -48,7 +48,7 @@
 
 <details> <summary> MapScenario </summary>
 
-* [ MapScenario ]()
+* [ MapScenario ](https://github.com/ln32/Project_RoglikeGame/wiki/MapScenario )
 
   >   > <details> <summary> [ List up ] </summary> 
   >   >  
@@ -113,7 +113,7 @@
 
 <details> <summary> Scene_Camp </summary>
 
-* [ CampScenario ]()
+* [ CampScenario ](https://github.com/ln32/Project_RoglikeGame/wiki/CampScenario )
 
   >    
   >    > <details> <summary> [ List up ] </summary> 
@@ -138,7 +138,7 @@
 
 <details> <summary> Scene_Shop </summary>
 
-* [ Scene_Shop ]()
+* [ ShopScenario ](https://github.com/ln32/Project_RoglikeGame/wiki/ShopScenario )
 
   > <details> <summary> [ List up ] </summary> 
   > 
