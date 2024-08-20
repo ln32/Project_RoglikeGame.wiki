@@ -113,7 +113,7 @@
 
 <details> <summary> Scene_Camp </summary>
 
-* [ CampScenario ]()
+* [ CampScenario ](https://github.com/ln32/Project_RoglikeGame/wiki/Camp_Scenario)
 
   >    
   >    > <details> <summary> [ List up ] </summary> 
