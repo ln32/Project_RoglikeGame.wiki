@@ -4,7 +4,7 @@
 
 * [ MyInputManager ](https://github.com/ln32/Project_RoglikeGame/wiki/MyInputManager) <!-- input react display 분리 -->
 
-* [ Drag Drop Sysytem](https://github.com/ln32/Project_RoglikeGame/wiki/DragDropSystem)
+* [ Drag Drop Sysytem ](https://github.com/ln32/Project_RoglikeGame/wiki/DragDropSystem)
   
   >   > <details> <summary> [ List up ] </summary> 
   >   > 
@@ -46,7 +46,7 @@
 
 > ***
 
-<details> <summary> MapScenario </summary>
+<details> <summary> Scene_Map </summary>
 
 * [ MapScenario ](https://github.com/ln32/Project_RoglikeGame/wiki/MapScenario )
 
@@ -138,7 +138,7 @@
 
 <details> <summary> Scene_Shop </summary>
 
-* [ ShopScenario ](https://github.com/ln32/Project_RoglikeGame/wiki/ShopScenario )
+* [ ShopScenario ](https://github.com/ln32/Project_RoglikeGame/wiki/ShopScenario)
 
   > <details> <summary> [ List up ] </summary> 
   > 
