@@ -4,31 +4,13 @@
 
 * [ MyInputManager ](https://github.com/ln32/Project_RoglikeGame/wiki/MyInputManager) <!-- input react display 분리 -->
 
-* [ SceneProcessor ](https://github.com/ln32/Project_RoglikeGame/wiki/SceneProcessor)
-  
-  >   > <details> <summary> [ List up ] </summary> 
-  >   > 
-  >   > * Arrive Scene ( = on init )
-  >   > * Exit Scene ( = on destory )
-  >   > </details>
-  > 
-  > * [ SceneToSceneFuncSGT ](https://github.com/ln32/Project_RoglikeGame/wiki/SceneToSceneFuncSGT)
-  >   
-  >   >   > <details> <summary> [ List up ] </summary> 
-  >   >   > 
-  >   >   > * Play Arrive Shader
-  >   >   > * Play ExitShader with Async Loading
-  >   >   > </details>
-  >   >  
-  >   >   * [ Custom Shader : Scene Change ](https://github.com/ln32/Custom-Visual-Effect#3-FogEffect_SceneChange)
-
-* [ Drag Drop Sysytem](https://github.com/ln32/Project_RoglikeGame/wiki/DragDropSystem)
+* [ Drag Drop Sysytem ](https://github.com/ln32/Project_RoglikeGame/wiki/DragDropSystem)
   
   >   > <details> <summary> [ List up ] </summary> 
   >   > 
   >   > * Interface iDragDropObject ( = DDO )
   >   > * Interface iResponseByDrop ( = RDB )
-  >   > * Interface iInvenSlot
+  >   > * Interface iInvenSlot ( = DDO && RDB )
   >   > * Interface iRDB_DDO_Manager ( = RDM )
   >   >
   >   >    > 
@@ -40,23 +22,42 @@
   >   >    >   * RDM : Event_Consume Item
   >   > </details>
 
+* [ SceneProcessor ](https://github.com/ln32/Project_RoglikeGame/wiki/SceneProcessor)
+  
+  >   > <details> <summary> [ List up ] </summary> 
+  >   > 
+  >   > * Arrive Scene ( = on init )
+  >   > * Exit Scene ( = on destory )
+  >   > * Inven Set ( = on Arrive & Exit )
+  >   > </details>
+  > 
+  > * [ SceneToSceneFuncSGT ](https://github.com/ln32/Project_RoglikeGame/wiki/SceneToSceneFuncSGT)
+  >   
+  >   >   > <details> <summary> [ List up ] </summary> 
+  >   >   > 
+  >   >   > * Play Arrive Shader 
+  >   >   > * Play Exit Shader 
+  >   >   > </details>
+  >   >  
+  >   >   * [ Custom Shader : Scene Change ](https://github.com/ln32/Custom-Visual-Effect)
+
 
 </details>
 
 > ***
 
-<details> <summary> MapScenario </summary>
+<details> <summary> Scene_Map </summary>
 
-* [ MapScenario ]()
+* [ MapScenario ](https://github.com/ln32/Project_RoglikeGame/wiki/MapScenario )
 
   >   > <details> <summary> [ List up ] </summary> 
   >   >  
-  >   > * SceneProcessor_Map  
-  >   > * Btn bind  <!-- over event 관리 -->
-  >   > * Light Shading
-  >   > * Data Ctrl
-  >   > * Reduce Batch
-  >   > * [ Custom Shader : CustomVoronoi ](https://github.com/ln32/Custom-Visual-Effect#1-CustomVoronoi)
+  >   > * [ SceneProcessor_Map ]   
+  >   > * [ Btn bind ]    <!-- over event 관리 -->
+  >   > * [ Light Shading ] 
+  >   > * [ Data Ctrl ]
+  >   > * [ Reduce Batch ] 
+  >   > * [ Custom Shader : CustomVoronoi ](https://github.com/ln32/Custom-Visual-Effect)
   >   > </details>
   >  
   > 
@@ -88,7 +89,6 @@
   >   >   >   * Set Event Pos
   >   >   >   * Connect Road  
   >   >   >   * Set node to detailed
-  >   >   >   * Set Background Sprites
   >   >   >   * Instantiate Siluet Node
   >   >   >   </details>
   >   >   
@@ -113,7 +113,7 @@
 
 <details> <summary> Scene_Camp </summary>
 
-* [ CampScenario ](https://github.com/ln32/Project_RoglikeGame/wiki/Camp_Scenario)
+* [ CampScenario ](https://github.com/ln32/Project_RoglikeGame/wiki/CampScenario )
 
   >    
   >    > <details> <summary> [ List up ] </summary> 
@@ -123,7 +123,7 @@
   >    > * RBD : Ingredient Slot
   >    > </details>
   >  
-  > * [ Camp : Ingredient Poker ]()
+  >  * [ Camp : Ingredient Poker ]()
   >   
   >   > <details> <summary> [ List up ] </summary> 
   >   >  
@@ -138,13 +138,13 @@
 
 <details> <summary> Scene_Shop </summary>
 
-* [ Scene_Shop ]()
+* [ ShopScenario ](https://github.com/ln32/Project_RoglikeGame/wiki/ShopScenario)
 
   > <details> <summary> [ List up ] </summary> 
   > 
   > > * SceneProcessor_Shop   
   > > * RBD : ItemInfo 
-  > > * [ Custom Particle: PopGainEffect ](https://github.com/ln32/Custom-Visual-Effect#2-PopGainEffect)
+  > > * [ Custom Particle: PopGainEffect ](https://github.com/ln32/Custom-Visual-Effect)
   > </details>
 
 </details>
